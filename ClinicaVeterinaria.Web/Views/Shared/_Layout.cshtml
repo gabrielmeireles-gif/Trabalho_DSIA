@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Clínica Veterinária</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+</head>
+<body>
+    <nav class="navbar navbar-expand navbar-dark bg-success mb-4">
+        <div class="container">
+            <span class="navbar-brand">Clínica Veterinária</span>
+            <div class="navbar-nav me-auto">
+                <a class="nav-link" asp-controller="Tutores" asp-action="Listar">Tutores</a>
+                <a class="nav-link" asp-controller="Animais" asp-action="Listar">Animais</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        @RenderBody()
+    </main>
+</body>
+</html>

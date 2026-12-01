@@ -1,0 +1,11 @@
+@model Tutor
+
+@{
+    ViewData["Title"] = "Novo tutor";
+}
+
+<h2>Novo tutor</h2>
+
+<form asp-action="Cadastrar" method="post">
+    <partial name="_Formulario" />
+</form>
