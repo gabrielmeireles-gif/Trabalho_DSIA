@@ -42,9 +42,10 @@ Host=localhost;Database=trabalho_dotnet;Username=postgres;Password=postgres
 
 Na pasta raiz do projeto:
 
-1. Restaurar a ferramenta do Entity Framework:
+1. Restaurar os pacotes e a ferramenta do Entity Framework:
 
 ```bash
+dotnet restore
 dotnet tool restore
 ```
 
