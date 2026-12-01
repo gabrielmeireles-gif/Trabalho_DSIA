@@ -1,0 +1,32 @@
+@url = http://localhost:5080
+
+### Listar animais
+GET {{url}}/api/animais
+
+### Buscar animal por id
+GET {{url}}/api/animais/1
+
+### Cadastrar animal (o tutor precisa existir)
+POST {{url}}/api/animais
+Content-Type: application/json
+
+{
+  "nome": "Rex",
+  "especie": "Cachorro",
+  "peso": 12.5,
+  "tutorId": 1
+}
+
+### Atualizar animal
+PUT {{url}}/api/animais/1
+Content-Type: application/json
+
+{
+  "nome": "Rex",
+  "especie": "Cachorro",
+  "peso": 14.2,
+  "tutorId": 1
+}
+
+### Excluir animal
+DELETE {{url}}/api/animais/1
